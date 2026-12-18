@@ -37,7 +37,7 @@ public class Main extends Activity {
 		super.onCreate(savedInstanceState);
 		setContentView(R.layout.activity_main);
 		//setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_PORTRAIT);
-		url = "file:///android_asset/index.html";
+		url = "https://vrajbhalala22-pixel.github.io/VYAPAR.PULSE.2/";
 
 		// Create reference to UI elements
 		webView = (WebView) findViewById(R.id.webview_compontent);
